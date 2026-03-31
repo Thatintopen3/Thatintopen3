@@ -28,3 +28,9 @@ I'm a Senior AI/ML Engineer with a passion for building scalable and intelligent
 - [Twitter](https://twitter.com/DavidChen_AI)
 
 Feel free to explore my repositories to see my work in action!
+
+## 📊 GitHub Stats:
+
+![Thatintopen3's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Thatintopen3&show_icons=true&theme=radical&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Thatintopen3&layout=compact&theme=radical&hide_border=true)
