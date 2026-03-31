@@ -13,6 +13,16 @@ I'm a Senior AI/ML Engineer with a passion for building scalable and intelligent
 - **Cloud**: AWS, GCP, Azure
 - **Tools**: Docker, Kubernetes, Git, CI/CD
 
+## ✨ Featured Projects:
+- [deep-learning-nlp](https://github.com/Thatintopen3/deep-learning-nlp): Deep learning models for NLP tasks like sentiment analysis and NER.
+- [javascript-ml-models](https://github.com/Thatintopen3/javascript-ml-models): Machine learning implementations using TensorFlow.js and Node.js.
+- [java-ai-algorithms](https://github.com/Thatintopen3/java-ai-algorithms): Implementations of AI algorithms like search and neural networks.
+- [cpp-ai-algorithms](https://github.com/Thatintopen3/cpp-ai-algorithms): High-performance AI/ML algorithms focusing on efficiency and speed.
+- [r-statistical-ml](https://github.com/Thatintopen3/r-statistical-ml): Advanced statistical modeling and machine learning applications.
+- [go-ai-microservices](https://github.com/Thatintopen3/go-ai-microservices): Go-based high-performance, scalable AI/ML microservices.
+- [rust-ml-framework](https://github.com/Thatintopen3/rust-ml-framework): A high-performance, safe, and concurrent machine learning framework in Rust.
+- [swift-ml-apps](https://github.com/Thatintopen3/swift-ml-apps): ML applications for Apple platforms using Core ML and Create ML.
+
 ## 💬 Let's Connect:
 - [LinkedIn](https://www.linkedin.com/in/davidchen-ai)
 - [Twitter](https://twitter.com/DavidChen_AI)
